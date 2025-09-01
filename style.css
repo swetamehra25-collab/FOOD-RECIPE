@@ -1,0 +1,210 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: aliceblue;
+}
+ button{
+    width: 100px;
+    height: 33px;
+    background-color: #ff9900;
+    border:none;
+    border-radius:8px;
+    font-size: 18px;
+ }
+ header{
+    background-color: black;
+    color: white;
+    height: 60px;
+    font-size: 18px;
+ }
+
+ .list a{
+    text-decoration: none;
+    color: white;
+ }
+
+ .menu{
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+ }
+
+ nav ul li{
+    list-style: none;
+    display: inline;
+    margin-right: 25px;
+    font-size: 20px;
+ }
+
+ .logo{
+    font-size: 50px;
+    font-style: italic;
+ }
+
+
+ .backgroundimage {
+    height: 800px;
+    background: url("https://media.istockphoto.com/id/683743820/photo/picnic-table-to-celebrate-4th-of-july.jpg?s=2048x2048&w=is&k=20&c=4J2cEpLYT3UJOPhSN5fWPLfp3kd8pZlvs8KE6mMuJbc=");
+    background-size: cover;
+    text-align: center;
+    padding: 300px;
+    opacity: 0.8;
+       
+ }
+
+ .backgroundimage h2{
+    font-size: 50px;
+    margin: 10px;
+    font-style: italic;
+    color:red;
+ }
+
+ .backgroundimage p{
+    font-size: 25px;
+    margin: 10px;
+
+ }
+
+ #dd{
+    margin-top: 790px;
+ }
+
+ .recipelist img{
+    width: 300px;
+ }
+
+ .recipestore{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+ }
+
+ .recipelist{
+    background-color: cornsilk;
+    padding: 25px;
+ }
+
+ .recipelist h2{
+    font-size:  50px;
+    font-style: italic;
+ }
+
+ .recipelist li{
+    font-size: 20px;
+ }
+ .recipelist h4{
+    font-size: 20px;
+ }
+
+ .recipes h3{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    font-size: 70px;
+    font-style: italic;
+    text-align: center;
+    color: #333;
+ }
+
+ .recipelist a{
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: #333;
+    color: white;
+    font-size: 20px;
+    padding-top: 10px;
+    height: 40px;
+
+ }
+
+ footer{
+    background-color: #000;
+ }
+
+ .footercontainer{
+    width: 100%;
+    padding: 70px,20px,30px;
+ }
+
+ .icons{
+    display: flex;
+    justify-content: center;
+ }
+
+ .icons a{
+    text-decoration: none;
+    padding: 10px;
+    background-color: white;
+    margin: 10px;
+    border-radius: 50%;
+ }
+
+ .icons a i{
+    font-size: 10px;
+    color: black;
+    opacity: 0.9;
+ }
+
+ .icons a:hover{
+    color:aliceblue;
+    transition: 0.5s;
+ }
+
+ .navfooter ul{
+    display: flex;
+    justify-content: center;
+ }
+
+ .navfooter ul li a{
+    color: aliceblue;
+    margin: 20px;
+    text-decoration: none;
+    font-size: 23px;
+    opacity: 0.7;
+    transition: 0.5s;
+ }
+
+ .navfooter ul li a:hover{
+    opacity: 1;
+ }
+
+ .footerside{
+    background-color: black;
+    padding: 20px;
+    text-align: center;
+ }
+
+ .footerside p{
+    color: white;
+    font-size: 20px;
+ }
+
+ .designer{
+    opacity: 0.7;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 400px;
+    margin-top: 0,5px;
+ }
+
+ .recipelist:hover{
+    background-color: #000;
+    color: whitesmoke;
+    transition: 0.5s;
+ }
+ 
+ .recipelist a:hover{
+    background-color: aliceblue;
+    color: #333;
+    transition: 0.5s;
+ }
+
+ .recipelist img:hover{
+    opacity:0.7
+ }
